@@ -1,0 +1,21 @@
+{
+  "name": "LegacyClaims360-CI",
+  "type": "build",
+  "queue": { "name": "Windows-2019-OnPrem-AgentPool" },
+  "process": {
+    "phases": [
+      {
+        "name": "Build Legacy Solution",
+        "steps": [
+          { "task": "NuGetRestore@1", "displayName": "NuGet restore" },
+          { "task": "VSBuild@1", "displayName": "Build LegacyClaims360.sln", "inputs": { "solution": "LegacyClaims360.sln", "platform": "Any CPU", "configuration": "Release", "vsVersion": "10.0" } },
+          { "task": "VSTest@2", "displayName": "Run smoke tests", "inputs": { "testSelector": "testAssemblies", "testAssemblyVer2": "**\\\\*SmokeTests.dll" } },
+          { "task": "PublishBuildArtifacts@1", "displayName": "Publish drop" }
+        ]
+      }
+    ]
+  },
+  "triggers": [
+    { "triggerType": "continuousIntegration", "branchFilters": [ "+refs/heads/master" ] }
+  ]
+}

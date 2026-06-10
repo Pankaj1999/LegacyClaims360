@@ -1,0 +1,5 @@
+Environment,ServerName,Role,OSVersion,PatchWindow
+DEV,DEVWEB01,Portal IIS Node,Windows Server 2012 R2,Sunday 02:00-04:00
+DEV,DEVWEB02,Portal IIS Node,Windows Server 2012 R2,Sunday 02:00-04:00
+UAT,UATWEB01,Portal IIS Node,Windows Server 2012 R2,Saturday 22:00-23:00
+PREPROD,PREWEB01,Portal IIS Node,Windows Server 2016,Saturday 22:00-23:00

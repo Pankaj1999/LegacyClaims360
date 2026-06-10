@@ -1,0 +1,4 @@
+Environment,BindingHost,Thumbprint,ExpiresOn,StoreLocation,Owner
+DEV,claims360.corp.local,6A12BF2E4A9D1C1A7B817A4D8CD990AA11223344,2027-02-10,LocalMachine\My,InfraOps
+UAT,claims360.corp.local,C1A9AA3EEA71520B8F129114F77AA8BB55667788,2026-12-19,LocalMachine\My,InfraOps
+PREPROD,claims360.corp.local,F0B122D9A5319219B1B7129939A8EF4499AABBCC,2026-08-05,LocalMachine\My,InfraOps

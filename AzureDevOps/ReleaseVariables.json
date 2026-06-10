@@ -1,0 +1,17 @@
+{
+  "DEV": {
+    "IIS.WebSiteName": "LegacyClaims360-Portal",
+    "IIS.AppPool": "LegacyClaims360-AppPool",
+    "Endpoint.ClaimsService": "net.tcp://DEVSVC01:8090/ClaimsService.svc"
+  },
+  "UAT": {
+    "IIS.WebSiteName": "LegacyClaims360-Portal",
+    "IIS.AppPool": "LegacyClaims360-AppPool",
+    "Endpoint.ClaimsService": "net.tcp://UATSVC01:8090/ClaimsService.svc"
+  },
+  "PREPROD": {
+    "IIS.WebSiteName": "LegacyClaims360-Portal",
+    "IIS.AppPool": "LegacyClaims360-AppPool",
+    "Endpoint.ClaimsService": "net.tcp://PRESVC01:8090/ClaimsService.svc"
+  }
+}

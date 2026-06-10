@@ -1,0 +1,8 @@
+{
+  "deploymentGroups": [
+    { "name": "DG-DEV-WEB", "targets": ["DEVWEB01", "DEVWEB02"] },
+    { "name": "DG-UAT-WEB", "targets": ["UATWEB01"] },
+    { "name": "DG-PRE-WEB", "targets": ["PREWEB01"] }
+  ],
+  "notes": "Targets are manually maintained by operations team and not source-controlled in YAML."
+}

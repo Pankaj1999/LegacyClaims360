@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E8FDF337-2D18-4476-BD4D-B8714B0F3002}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ClaimsServices.WCF</RootNamespace>
+    <AssemblyName>ClaimsServices.WCF</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Runtime.Serialization" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClaimsService.svc.cs">
+      <DependentUpon>ClaimsService.svc</DependentUpon>
+    </Compile>
+    <Compile Include="IClaimsService.cs" />
+    <Compile Include="Models\ClaimSubmissionRequest.cs" />
+    <Compile Include="Models\ClaimSubmissionResult.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ClaimsService.svc" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>
