@@ -1,0 +1,7 @@
+LegacyClaims360 depends on the following machine-level assumptions:
+
+1. Oracle.ManagedDataAccess assembly is installed in GAC on IIS servers.
+2. net.tcp listener adapter service is enabled and auto-started.
+3. ASP.NET v4.0 has been registered with IIS using aspnet_regiis.
+4. Event Log source "LegacyClaims360" exists for service-level diagnostics.
+5. Custom machine.config section handlers are present from 2017 operations baseline.

@@ -1,0 +1,6 @@
+body { font-family: Segoe UI, Arial, sans-serif; background: #f4f7fb; margin: 0; }
+.panel { width: 720px; margin: 40px auto; background: #fff; border: 1px solid #d5dce7; padding: 24px; }
+h2 { color: #1c3f6e; margin-top: 0; }
+label { display: block; margin-top: 12px; font-weight: 600; }
+input, textarea { width: 100%; padding: 8px; margin-top: 4px; }
+.status { display: block; margin-top: 12px; color: #2c5f2d; }

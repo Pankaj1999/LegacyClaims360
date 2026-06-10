@@ -1,0 +1,23 @@
+{
+  "name": "LegacyClaims360-Release",
+  "environments": [
+    {
+      "name": "DEV",
+      "preDeployApprovals": { "approvals": [ { "approver": "CORP\\\\dev-release-managers", "isAutomated": false } ] },
+      "deployPhases": [ { "name": "IIS Deploy", "workflowTasks": [ { "name": "IISWebAppDeploymentOnMachineGroup", "inputs": { "MachineGroupName": "DG-DEV-WEB", "WebSiteName": "LegacyClaims360-Portal" } } ] } ]
+    },
+    {
+      "name": "UAT",
+      "preDeployApprovals": { "approvals": [ { "approver": "CORP\\\\uat-approvers", "isAutomated": false } ] },
+      "deployPhases": [ { "name": "IIS Deploy", "workflowTasks": [ { "name": "IISWebAppDeploymentOnMachineGroup", "inputs": { "MachineGroupName": "DG-UAT-WEB", "WebSiteName": "LegacyClaims360-Portal" } } ] } ]
+    },
+    {
+      "name": "PREPROD",
+      "preDeployApprovals": { "approvals": [ { "approver": "CORP\\\\cab-approvers", "isAutomated": false } ] },
+      "deployPhases": [ { "name": "IIS Deploy", "workflowTasks": [ { "name": "IISWebAppDeploymentOnMachineGroup", "inputs": { "MachineGroupName": "DG-PRE-WEB", "WebSiteName": "LegacyClaims360-Portal" } } ] } ]
+    }
+  ],
+  "artifacts": [
+    { "type": "Build", "alias": "_LegacyClaims360-CI", "definitionReference": { "definition": { "name": "LegacyClaims360-CI" } } }
+  ]
+}
